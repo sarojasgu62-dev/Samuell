@@ -1,13 +1,166 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-<link href="img/Escudo-Inem-Transp.png"rel="icon">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <Samuel rojas>Document</title>
+
+    <title>Universo Quiz</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #071126, #102b5c, #160b35);
+            color: white;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 20px;
+            background: rgba(0, 0, 0, 0.35);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 38px;
+        }
+
+        header p {
+            font-size: 18px;
+            color: #d5e6ff;
+        }
+
+        .contenedor {
+            width: 90%;
+            max-width: 900px;
+            margin: 30px auto;
+        }
+
+        .tarjeta {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            padding: 25px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+        }
+
+        .info {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .dato {
+            background: rgba(0, 0, 0, 0.25);
+            padding: 18px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .dato h3 {
+            margin: 0 0 8px;
+            color: #9fd0ff;
+        }
+
+        .dato p {
+            margin: 0;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .juego {
+            text-align: center;
+        }
+
+        .juego h2 {
+            font-size: 28px;
+        }
+
+        iframe {
+            width: 100%;
+            max-width: 700px;
+            height: 520px;
+            border: none;
+            border-radius: 15px;
+            background: white;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #b9c9e8;
+        }
+
+        @media (max-width: 600px) {
+            .info {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 28px;
+            }
+
+            iframe {
+                height: 450px;
+            }
+        }
+    </style>
 </head>
+
 <body>
-    <p>Mi nombre es Samuel, tengo 17 años y uno de mis colores favoritos es el verde, porque transmite tranquilidad y naturaleza. Me considero una persona con gustos sencillos, tranquila y con interés por aprender cosas nuevas. Disfruto pasar tiempo en mis actividades favoritas y siempre trato de ser auténtico con mi forma de ser.
-</p>
+
+    <header>
+        <h1> UNIVERSO QUIZ </h1>
+        <p>Explora el universo y demuestra cuánto sabes sobre el espacio</p>
+    </header>
+
+    <main class="contenedor">
+
+        <section class="info">
+
+            <div class="dato">
+                <h3> Tema</h3>
+                <p>El Universo</p>
+            </div>
+
+            <div class="dato">
+                <h3> Preguntas</h3>
+                <p>20</p>
+            </div>
+
+            <div class="dato">
+                <h3> Objetivo</h3>
+                <p>¡Aprender!</p>
+            </div>
+
+        </section>
+
+        <section class="tarjeta juego">
+
+            <h2>Pon a prueba tus conocimientos</h2>
+
+            <p>
+                Responde correctamente las preguntas sobre planetas,
+                estrellas, galaxias y otros misterios del universo.
+            </p>
+
+            <br>
+
+           <iframe style="max-width:100%" src="https://wordwall.net/es/embed/b2da5fa6e236402d833cc865d50d6aaa?themeId=1&templateId=5&fontStackId=0" width="500" height="380" frameborder="0" allowfullscreen></iframe>
+        </section>
+
+    </main>
+
+    <footer>
+         Proyecto educativo - Quiz del Universo
+    </footer>
+
 </body>
 </html>
